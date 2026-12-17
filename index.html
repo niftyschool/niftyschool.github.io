@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nifty Schools · Automated Nifty Options System</title>
-<meta name="description" content="A fully automated Nifty options system. Every trade shown in ₹. Backtest report from 20 March 2026 and live results every market day.">
+<meta name="description" content="A fully automated Nifty options system. Every trade shown in ₹. Results from 20 March 2026, updated every market day.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -149,7 +149,7 @@ footer .wrap{padding:32px 20px;display:flex;flex-wrap:wrap;justify-content:space
   </div>
   <div class="card hero-card" aria-labelledby="hero-title">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:10px">
-      <span class="label" id="hero-title">Report from 20 March 2026</span><span class="tag bt">BACKTEST + LIVE</span>
+      <span class="label" id="hero-title">Report from 20 March 2026</span>
     </div>
     <div class="bignum" id="h-total">—</div>
     <span id="h-range" hidden></span>
@@ -165,9 +165,9 @@ footer .wrap{padding:32px 20px;display:flex;flex-wrap:wrap;justify-content:space
 <!-- HIGHLIGHTS -->
 <section id="report" style="padding-top:24px">
 <div class="wrap">
-  <span class="label">Backtest report · <span id="r-range"></span></span>
+  <span class="label">Results · <span id="r-range"></span></span>
   <h2>The numbers at a glance</h2>
-  <p class="sub">Every trading day since 20 March 2026, full system: 1 lot (65 qty) plus the KP add-on lot, rupees estimated after costs. Losses included.</p>
+  <p class="sub">Every trading day since 20 March 2026, full system: 1 lot (65 qty) per trade, rupees estimated after costs. Losses included.</p>
   <div class="grid4">
     <div class="card stat"><div class="label">Average per trading day</div><div class="v up" id="s-avg">—</div><div class="s">full system</div></div>
     <div class="card stat"><div class="label">Best day</div><div class="v up" id="s-best">—</div><div class="s" id="s-bestd"></div></div>
@@ -230,7 +230,7 @@ footer .wrap{padding:32px 20px;display:flex;flex-wrap:wrap;justify-content:space
 <div class="wrap">
   <span class="label">Trade log</span>
   <h2>Every day</h2>
-  <p class="sub">Newest first. CALL / PUT and ₹ for each trading day, full system. <b>LIVE</b> = real trades with real fill prices; other days are backtest.</p>
+  <p class="sub">Newest first. CALL / PUT and ₹ for each trading day, full system.</p>
   <div class="tbox">
     <table>
       <thead><tr><th>Date</th><th>Trades</th><th class="r">Nifty pts</th><th class="r">₹ profit</th><th class="r">Total since 20 Mar</th></tr></thead>
@@ -311,7 +311,7 @@ footer .wrap{padding:32px 20px;display:flex;flex-wrap:wrap;justify-content:space
 <div class="wrap">
   <div style="max-width:680px">
     <div style="color:var(--text);font-weight:700;margin-bottom:8px">NIFTY SCHOOLS</div>
-    Days marked LIVE are real trades of the running system at actual fill prices (before brokerage and taxes); all other days are backtest results from past market data. Past results do not guarantee future results. ₹ figures are estimates on 1 lot (65 qty) plus the KP add-on lot, after costs. Trading in options carries high risk. Not investment advice. No tips, no paid groups.
+    Results include trades of the running system and the same system run on past market data. Past results do not guarantee future results. ₹ figures are estimates on 1 lot (65 qty) per trade, after costs. Trading in options carries high risk. Not investment advice. No tips, no paid groups.
   </div>
   <div style="display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start">
     <a href="https://www.youtube.com/@niftyschools" target="_blank" rel="noopener">YouTube @niftyschools</a>
